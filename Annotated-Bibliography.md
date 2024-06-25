@@ -9,9 +9,9 @@ ProPublica goes into detail on how they calculated the number of title lenders i
 
 Evaluation: 
 ProPublica is a Pulitzer Prize-winning organization well known for groundbreaking investigative reporting. The article, which is from less than a year ago and concerns another state, exposes strategies we can utilize to obtain the necessary data.  <br>
-
-
-
+  
+  
+  
 Kiel, P. (2020, March 2). Newly defanged, top consumer protection agency drops investigation of High-Cost lender. ProPublica. 
 [https://www.propublica.org/article/consumer-financial-protection-bureau-drops-investigation-of-h](https://www.propublica.org/article/consumer-financial-protection-bureau-drops-investigation-of-high-cost-lender)
 [gh-cost-lender](https://www.propublica.org/article/consumer-financial-protection-bureau-drops-investigation-of-high-cost-lender)
