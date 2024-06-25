@@ -17,7 +17,7 @@ Company Name, Street Address, City. Zip Code, Company ID, Branch ID.
 The unit of observation in our data is NMLS Company ID, which groups unique lending locations by their Company.
 Each individual location has a unique Branch ID.
 
-**What in the Dataset is important for our project? **
+**What in the Dataset is important for our project?**
 
 Demographic information
 Race, Income Level, Gender, Age, Family and Marital Status, Employment Status, Education Level, Veteran Status, Disability Status
