@@ -2,7 +2,7 @@ https://docs.google.com/document/d/1DSU-jWOiP85E2q4KFR24FyzhVdpCq60g8YPlCb8awkA/
 
 We mimicked the annotated bibliography section of the examples included in the project tasks document. Our format is Citation, Summary, Evaluation, and Next Source. We recognize that as of right now, we do not have many academic peer-reviewed papers and sources, which we are currently working on incorporating. <br>
 
-Coker, J. J. (2023, July 13). How we measured the title lending industry in Georgia. ProPublica. https://www.propublica.org/article/how-we-measured-title-lending-industry-georgia
+**Coker, J. J. (2023, July 13). How we measured the title lending industry in Georgia. ProPublica. https://www.propublica.org/article/how-we-measured-title-lending-industry-georgia**
 
 Summary: 
 ProPublica goes into detail on how they calculated the number of title lenders in the state of Georgia. Because they are classified as pawn shops, they had to use Google Maps and company websites to find the number. To find the volume of title loans, journalists obtained information on all car liens in the state of Georgia. 
@@ -12,9 +12,9 @@ ProPublica is a Pulitzer Prize-winning organization well known for groundbreakin
   
   
   
-Kiel, P. (2020, March 2). Newly defanged, top consumer protection agency drops investigation of High-Cost lender. ProPublica. 
-[https://www.propublica.org/article/consumer-financial-protection-bureau-drops-investigation-of-h](https://www.propublica.org/article/consumer-financial-protection-bureau-drops-investigation-of-high-cost-lender)
-[gh-cost-lender](https://www.propublica.org/article/consumer-financial-protection-bureau-drops-investigation-of-high-cost-lender)
+**Kiel, P. (2020, March 2). Newly defanged, top consumer protection agency drops investigation of High-Cost lender. ProPublica. **
+**[https://www.propublica.org/article/consumer-financial-protection-bureau-drops-investigation-of-h](https://www.propublica.org/article/consumer-financial-protection-bureau-drops-investigation-of-high-cost-lender)**
+**[gh-cost-lender](https://www.propublica.org/article/consumer-financial-protection-bureau-drops-investigation-of-high-cost-lender)**
 
 Summary: 
 In 2013, ProPublica published an article about an investigation into a predatory lending company called World Finance. The Consumer Financial Protection Bureau is investigating World Finance due to its unfair practices. The CFPB dropped a lawsuit on a group of payday lenders whose loan interest rates have reached over 950%. These high interest rates force borrowers to stay in a cycle of debt. However, there was a change in the head of CFPB, and due to this, the lawsuit disappeared. This clearly shows the head of CFPB is using his time to benefit donors in the predatory lending market who support his campaign. The CFPB can potentially positively impact these short-term loans compared to long-term ones. 
@@ -24,9 +24,9 @@ This article sheds light on the issue of predatory lending and corporations, hel
 
 
 
-Kiel, P. (2020a, February 13). Let the game of Whack-A-Mole begin: Feds put forward new payday rules. ProPublica. 
-[https://www.propublica.org/article/let-the-game-of-whack-a-mole-begin-feds-put-forward-new-pa](https://www.propublica.org/article/let-the-game-of-whack-a-mole-begin-feds-put-forward-new-payday-rules)
-[yday-rules](https://www.propublica.org/article/let-the-game-of-whack-a-mole-begin-feds-put-forward-new-payday-rules)
+**Kiel, P. (2020a, February 13). Let the game of Whack-A-Mole begin: Feds put forward new payday rules. ProPublica. **
+**[https://www.propublica.org/article/let-the-game-of-whack-a-mole-begin-feds-put-forward-new-pa](https://www.propublica.org/article/let-the-game-of-whack-a-mole-begin-feds-put-forward-new-payday-rules)**
+**[yday-rules](https://www.propublica.org/article/let-the-game-of-whack-a-mole-begin-feds-put-forward-new-payday-rules)**
 
 Let The Game of Whack-A-Mole Begin: Feds Put Forward New Payday Rules
 Summary: 
@@ -37,9 +37,10 @@ This article is from 2015, it is important to check if these proposed regulation
 
 
 
-Kiel, P. (2020a, February 13). Insta-Loophole: In Florida, High-Cost lender skirts the law. ProPublica. 
-https://www.propublica.org/article/insta-loophole-in-florida-high-cost-lender-skirts-the-law
-Insta-Loophole: In Florida, High-Cost Lender Skirts the Law
+**Kiel, P. (2020a, February 13). Insta-Loophole: In Florida, High-Cost lender skirts the law. ProPublica. **
+**https://www.propublica.org/article/insta-loophole-in-florida-high-cost-lender-skirts-the-law**
+**Insta-Loophole: In Florida, High-Cost Lender Skirts the Law**
+
 Summary: 
 New quick loan regulations should stop the spread of predatory lending locations, but new locations are still popping up with new loopholes to get around rules and regulations. Florida, at the time, was not pushing to suppress these loopholes.
 
@@ -48,9 +49,10 @@ Although the article is from 2014, it highlights the lengths to which these lend
 
 
 
-Kiel, P. (2020c, February 13). To protect service members, Defense Department plans broad ban on High-Cost loans. ProPublica. 
-[https://www.propublica.org/article/protect-service-members-defense-department-plans-broad-ba](https://www.propublica.org/article/protect-service-members-defense-department-plans-broad-ban-high-cost-loans)
-[n-high-cost-loans](https://www.propublica.org/article/protect-service-members-defense-department-plans-broad-ban-high-cost-loans)
+**Kiel, P. (2020c, February 13). To protect service members, Defense Department plans broad ban on High-Cost loans. ProPublica. **
+**[https://www.propublica.org/article/protect-service-members-defense-department-plans-broad-ba](https://www.propublica.org/article/protect-service-members-defense-department-plans-broad-ban-high-cost-loans)**
+**[n-high-cost-loans](https://www.propublica.org/article/protect-service-members-defense-department-plans-broad-ban-high-cost-loans)**
+
 Summary: 
 The Department of Defense released rules targeting practices that high-cost lenders use, prohibiting them from charging service members interest rates over 36%. The new rules would overhaul the Military Lending Act of 2007. Laws have been created for these short-term loans; however, lenders have been able to circumvent the law by changing these loans into long-term ones. These lenders are exploiting a multitude of men in service. 
 
@@ -59,9 +61,10 @@ This is important because it shows the brutality and tactics these lenders use. 
 
 
 
-Kiel, P. (2020a, February 13). High-Cost Lender World Finance target of federal probe. ProPublica. 
-https://www.propublica.org/article/high-cost-lender-world-finance-target-of-federal-probe
-High-Cost Lender World Finance Target of Federal Probe
+**Kiel, P. (2020a, February 13). High-Cost Lender World Finance target of federal probe. ProPublica. **
+**https://www.propublica.org/article/high-cost-lender-world-finance-target-of-federal-probe**
+**High-Cost Lender World Finance Target of Federal Probe**
+
 Summary: 
 In 2014, the largest lender corporation, World was under investigation by the CFPB. Their business model is based on deceiving low-income families to let their loans roll over to increase their interest. They package their loans with useless insurance products with the loans which allow them to dodge state interest caps. 
 
@@ -70,8 +73,8 @@ Important because it shows how predatory lending is on a pretty big scale exploi
 
 
 
-Cho, M. (2020, March 7). Podcast: How a $1,000 Loan Ballooned into a $40,000 Debt. ProPublica.
- https://www.propublica.org/podcast/how-a-1000-loan-ballooned-into-a-40000-debt
+**Cho, M. (2020, March 7). Podcast: How a ,000 Loan Ballooned into a 0,000 Debt. ProPublica.**
+ **https://www.propublica.org/podcast/how-a-1000-loan-ballooned-into-a-40000-debt**
 
 Summary: 
 This article is about a borrower who took out a $1000 loan from AmeriCash at 240% interest. When she was unable to pay it, the company sued her for $5,300 and forced her into debt over $40,000. Many high-cost lenders are suing those unable to pay them back, and when they do, they can still end up in debt as a result of the accruing legal fees.
@@ -81,9 +84,10 @@ This article is a real-life example of how predatory lenders take advantage of i
 
 
 
-Kiel, P. (2020e, February 14). When lenders sue, quick cash can turn into a lifetime of debt. ProPublica. 
-https://www.propublica.org/article/when-lenders-sue-quick-cash-can-turn-into-a-lifetime-of-debt
-When Lenders Sue, Quick Cash Can Turn Into a Lifetime of Debt
+**Kiel, P. (2020e, February 14). When lenders sue, quick cash can turn into a lifetime of debt. ProPublica. **
+**https://www.propublica.org/article/when-lenders-sue-quick-cash-can-turn-into-a-lifetime-of-debt**
+**When Lenders Sue, Quick Cash Can Turn Into a Lifetime of Debt**
+
 Summary: 
 In Missouri and Oklahoma, lenders have filed more than 29,000 lawsuits annually. Lenders file tens of thousands of lawsuits against their customers each year. These lawsuits tend to be profitable for the lender as they increase the debt owed by the borrower, with some states even allowing the lender to charge the borrower for litigation costs. After these lawsuits, the borrower’s debt will still continue to accrue at a high interest rate. In some cases, lenders are allowed to garnish the borrower’s wages. This garnishing can drastically affect the lives of borrowers, especially if they have low wages and live paycheck to paycheck (they can garnish ¼ of their wages). There are only four states that have a law prohibiting the garnishing of wages. In one specific case, a Judge in Missouri compared the position of a debtor to that of an indentured servant. There are even instances in which consumers have been sued multiple times. Specifically, In Oklahoma, there have been 11 borrowers who have been sued over 9 times. In Oklahoma over 95,000 lawsuits have been filed in the past 5 years, with the lenders specifically targeting employed borrowers in an attempt to garnish their wages.
 
@@ -92,9 +96,10 @@ Lenders use litigation to extract even more money or assets from their borrowers
 
 
 
-Kiel, P. (2013c, September 3). To Dodge law, high-cost lender offers cash for free. ProPublica. 
-https://www.propublica.org/article/high-cost-lender-offers-cash-for-free-to-dodge-law
-To Dodge Law, High-Cost Lender Offers Cash for Free
+**Kiel, P. (2013c, September 3). To Dodge law, high-cost lender offers cash for free. ProPublica. **
+**https://www.propublica.org/article/high-cost-lender-offers-cash-for-free-to-dodge-law**
+**To Dodge Law, High-Cost Lender Offers Cash for Free**
+
 Summary: 
 A Consumer Federation of America study and the Center for Responsible Lending found that the average borrower renews a loan eight times. However, in Texas, there are a multitude of ordinances that prohibit payday lenders from renewing loans. To avoid this regulation, TitleMax has sent customers to locations outside the city where these regulations are not in place. While the renewal regulation does inhibit lenders from trapping borrowers as easily, the lenders can still maintain their control over borrowers by circumventing the rules geographically. This circumvention is a prime example of the ease with which predatory lenders find ways around any attempt at government regulation. 
 
@@ -103,9 +108,10 @@ This article fits in perfectly with others that highlight predatory lenders’ a
 
 
 
-Kiel, P. (2013b, August 6). How One state succeeded in restricting payday loans. ProPublica. 
-https://www.propublica.org/article/how-one-state-succeeded-in-restricting-payday-loans
-How One State Succeeded in Restricting Payday Loans
+**Kiel, P. (2013b, August 6). How One state succeeded in restricting payday loans. ProPublica. **
+**https://www.propublica.org/article/how-one-state-succeeded-in-restricting-payday-loans**
+**How One State Succeeded in Restricting Payday Loans**
+
 Summary: 
 Washington State consumers pushed for a law restricting payday lenders; however, they quickly realized that would not work. Washington State changed its approach and passed a bill restricting borrowers from taking out more than eight loans yearly. This law unfortunately did not have a huge impact on the borrowers, but reduced the number of payday loan stores in Washington state by 42 percent.
 
@@ -114,9 +120,10 @@ It is important to see the effect of implementing a law on predatory lending. Th
 
 
 
-Kiel, P. (2013, May 15). On victory drive, soldiers defeated by debt. ProPublica. 
-https://www.propublica.org/article/on-victory-drive-soldiers-defeated-by-debt
-On Victory Drive, Soldiers Defeated by Debt
+**Kiel, P. (2013, May 15). On victory drive, soldiers defeated by debt. ProPublica. **
+**https://www.propublica.org/article/on-victory-drive-soldiers-defeated-by-debt**
+**On Victory Drive, Soldiers Defeated by Debt**
+
 Summary: 
 According to the article, The Military Lending Act is too specific, as lenders can easily get around its imposed regulations. The act covered auto title loans and payday loans, but lenders continued to abuse other forms of loans or change the specifications of existing loans to adhere to new rules. For title loans, the legislation only limited interest rates on title loans that lasted under 6 months, so lenders simply extended the duration of all their loans. 
 
