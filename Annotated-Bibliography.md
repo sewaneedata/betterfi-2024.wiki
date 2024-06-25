@@ -1,6 +1,6 @@
-https://docs.google.com/document/d/1DSU-jWOiP85E2q4KFR24FyzhVdpCq60g8YPlCb8awkA/edit?usp=sharing
+https://docs.google.com/document/d/1DSU-jWOiP85E2q4KFR24FyzhVdpCq60g8YPlCb8awkA/edit?usp=sharing <br>
 
-We mimicked the annotated bibliography section of the examples included in the project tasks document. Our format is Citation, Summary, Evaluation, and Next Source. We recognize that as of right now, we do not have many academic peer-reviewed papers and sources, which we are currently working on incorporating.
+We mimicked the annotated bibliography section of the examples included in the project tasks document. Our format is Citation, Summary, Evaluation, and Next Source. We recognize that as of right now, we do not have many academic peer-reviewed papers and sources, which we are currently working on incorporating. <br>
 
 Coker, J. J. (2023, July 13). How we measured the title lending industry in Georgia. ProPublica. https://www.propublica.org/article/how-we-measured-title-lending-industry-georgia
 
@@ -8,7 +8,7 @@ Summary:
 ProPublica goes into detail on how they calculated the number of title lenders in the state of Georgia. Because they are classified as pawn shops, they had to use Google Maps and company websites to find the number. To find the volume of title loans, journalists obtained information on all car liens in the state of Georgia. 
 
 Evaluation: 
-ProPublica is a Pulitzer Prize-winning organization well known for groundbreaking investigative reporting. The article, which is from less than a year ago and concerns another state, exposes strategies we can utilize to obtain the necessary data. 
+ProPublica is a Pulitzer Prize-winning organization well known for groundbreaking investigative reporting. The article, which is from less than a year ago and concerns another state, exposes strategies we can utilize to obtain the necessary data.  <br>
 
 
 
