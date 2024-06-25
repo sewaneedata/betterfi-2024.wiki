@@ -13,7 +13,7 @@ ProPublica is a Pulitzer Prize-winning organization well known for groundbreakin
   
   
 **Kiel, P. (2020, March 2). Newly defanged, top consumer protection agency drops investigation of High-Cost lender. ProPublica. **
-**[https://www.propublica.org/article/consumer-financial-protection-bureau-drops-investigation-of-h](https://www.propublica.org/article/consumer-financial-protection-bureau-drops-investigation-of-high-cost-lender)**
+**[[https://www.propublica.org/article/consumer-financial-protection-bureau-drops-investigation-of-h](https://www.propublica.org/article/consumer-financial-protection-bureau-drops-investigation-of-high-cost-lender)**](https://www.propublica.org/article/consumer-financial-protection-bureau-drops-investigation-of-high-cost-lender)**
 
 Summary: 
 In 2013, ProPublica published an article about an investigation into a predatory lending company called World Finance. The Consumer Financial Protection Bureau is investigating World Finance due to its unfair practices. The CFPB dropped a lawsuit on a group of payday lenders whose loan interest rates have reached over 950%. These high interest rates force borrowers to stay in a cycle of debt. However, there was a change in the head of CFPB, and due to this, the lawsuit disappeared. This clearly shows the head of CFPB is using his time to benefit donors in the predatory lending market who support his campaign. The CFPB can potentially positively impact these short-term loans compared to long-term ones. 
