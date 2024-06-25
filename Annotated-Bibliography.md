@@ -129,14 +129,10 @@ According to the article, The Military Lending Act is too specific, as lenders c
 Evaluation: 
 This article highlights the ongoing struggle between lawmakers and lenders over legislation and attempts to regulate predatory lending. Lawmakers are never able to fully quash the lenders, as the lenders are always able to circumvent any new rules or regulations. This article represents like many others before it, the amount of power these predatory lenders firm.
 
-https://www.propublica.org/article/consumer-financial-protection-bureau-fines-titlemax-15-million-for-predatory-lending
-Consumer Financial Protection Bureau Fines TitleMax $15 Million for Predatory Lending
-Summary: CFPB fines TitleMac 15Mil for intentionally evading laws meant to protect borrowers. 
 
+**(2022, March 23). Brighter Futures begin with hope. Hope Policy Institute. **
+**http://hopepolicy.org/blog/high-cost-debt-traps-widen-racial-wealth-gaps-in-memphis-tn/**
 
-
-(2022, March 23). Brighter Futures begin with hope. Hope Policy Institute. 
-http://hopepolicy.org/blog/high-cost-debt-traps-widen-racial-wealth-gaps-in-memphis-tn/
 Summary: 
 In Memphis there are a lot of high-cost debt-trap payday, car and title loan firms that charge often over 400% APR, which is dangerous for the borrower, and can cause serious financial consequences like repossession, foreclosure, and bankruptcy. These places in Memphis lead to a more firm racial divide, affecting black and latino neighborhoods. 
 
@@ -145,8 +141,8 @@ These points are expressed in the suggested literature from Dr. Peterson, but th
 
 
 
-Li, W., Parrish, L., Ernst, K. S., & Davis, D. (2009). Predatory Profiling: The role of race and ethnicity in the location of payday lenders in California. Social Science Research Network. 
-https://doi.org/10.2139/ssrn.1531333
+**Li, W., Parrish, L., Ernst, K. S., & Davis, D. (2009). Predatory Profiling: The role of race and ethnicity in the location of payday lenders in California. Social Science Research Network. **
+**https://doi.org/10.2139/ssrn.1531333**
 
 Summary: 
 Individuals who take out payday loans are disproportionately African American and Latino, with predatory lending firms more concentrated in these communities and are still targeted despite similar economic conditions in more predominantly white areas. Even when controlling other factors, ethnicity and race still influence the firms’ location. These loans impose a burden on these communities and drain around $247 million annually from African American and Latino borrowers in California. Compared to bank location, banks are not located based on ethnicity and race, it is not a main factor in deciding branch locations. The article suggests in-depth changes like interest rate caps and strict regulations on lenders to protect vulnerable communities. 
@@ -166,7 +162,8 @@ This article, like the last one, is important to have because it further emphasi
 
 
 
-Riley, L., Green, L. E., & Zuiker, V. S. (2022, May 27). Lived experiences with payday loans: African American ... Wiley Online Library. https://onlinelibrary.wiley.com/doi/full/10.1111/fcsr.12441
+**Riley, L., Green, L. E., & Zuiker, V. S. (2022, May 27). Lived experiences with payday loans: African American ... Wiley Online Library. https://onlinelibrary.wiley.com/doi/full/10.1111/fcsr.12441**
+
 Summary: 
 The article finds that single African American mothers turn to payday loans out of a necessity, as a result of a need for quick cash and lack of traditionally available credit resources and financial literacy. Citing a debt trap, the article talks about how easy and vicious the cycle of debt is for African American single mothers, and how shameful it makes them feel. The paper emphasizes that mothers felt it was the right choice for them to make even if it incurred further problems, highlighting the need for more stable financial resources and access to credit. Employees who come from similar backgrounds as their clients through these companies understand the situations they are in but it emphasizes an ethical dilemma. Through the cycle of debt the company creates customer retention, teaching customers to return for additional loans and increasing their reliance. Employees know what they’re doing is difficult and morally gray and many employees leave their jobs because of it or cave in and continue harmful practices of promoting predatory lending practices.
 
@@ -175,7 +172,8 @@ This paper is extremely important because it goes in depth with a specific group
 
 
 
-Bhutta, N., Skiba, P. M., & Tobacman, J. (2012, October 13). Payday loan choices and consequences. SSRN. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2160947
+**Bhutta, N., Skiba, P. M., & Tobacman, J. (2012, October 13). Payday loan choices and consequences. SSRN. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2160947**
+
 Summary: 
 Borrowers and users of payday loans lack access to credit and have poor credit histories, which make them vulnerable to high-cost loans. The researchers find that payday loans do not improve the lives of the borrowers and do not help borrowers achieve financial stability. Borrowers often engage in frequent lending, including taking out new loans to repay old ones, leading to a cycle of debt. This study in particular focuses on fees associated with the loans which can end up exceeding the original loan cost over time and harming the borrower’s ability to pay off their debts. The study suggests that policymakers should move towards stricter regulations and more affordable credit options for low-income individuals, to protect them from the high costs associated with payday loans. 
 
@@ -184,7 +182,7 @@ This is important because it is an academic source that contends with many of th
 
 
 
-Melzer, B. T. (2011). The real costs of Credit Access: Evidence from the payday lending market*. The Quarterly Journal of Economics, 126(1), 517–555. https://doi.org/10.1093/qje/qjq009, https://www.brianmelzer.com/wp-content/uploads/2016/12/realcosts_melzer_final_wp.pdf
+**Melzer, B. T. (2011). The real costs of Credit Access: Evidence from the payday lending market*. The Quarterly Journal of Economics, 126(1), 517–555. https://doi.org/10.1093/qje/qjq009, https://www.brianmelzer.com/wp-content/uploads/2016/12/realcosts_melzer_final_wp.pdf**
 
 Summary: 
 The researcher uses geographical data about the availability of payday lenders and estimates the effects of credit access in low-income households. Melzer finds that payday loans and people who take out loans have more economic hardships afterward, and that the hardship of incurring additional debt to pay off previous debt inhibits the individuals’ ability to pay important bills. The study finds that payday lending disproportionately affects low-income households and that there is no evidence for these loans alleviating financial and economic disparity.
@@ -194,7 +192,8 @@ This article is worth mentioning because it is very similar to our project as we
 
 
 
-Lee, M. R., Williams, R. W., Burkey, M. L., Caplovitz, D., Caskey, J. P., Downey, L., Frank, R. H., Graves, S. M., Hacker, J. S., Heynen, N., Houston, D., Huckstep, A., & Immergluck, D. (2009, June 26). Payday lenders and economically distressed communities: A spatial analysis of financial predation. The Social Science Journal. https://www.sciencedirect.com/science/article/abs/pii/S0362331909000305
+**Lee, M. R., Williams, R. W., Burkey, M. L., Caplovitz, D., Caskey, J. P., Downey, L., Frank, R. H., Graves, S. M., Hacker, J. S., Heynen, N., Houston, D., Huckstep, A., & Immergluck, D. (2009, June 26). Payday lenders and economically distressed communities: A spatial analysis of financial predation. The Social Science Journal. https://www.sciencedirect.com/science/article/abs/pii/S0362331909000305**
+
 Summary: used 
 There are twice as many payday lenders than Mcdonalds in the United States. There have been a multitude of states that have passed regulations and restrictions on these lenders. Even cities have passed ordinances to slow the spread of the loans. Argue that payday lenders are a sign of economic distress and serve as a catalyst in creating more distress in communities. Using the Geographic information system to be able to identify the socio-demographic characteristics to learn about what people are being affected, this study focuses in Denver Colorado as the number of distressed people has increased with the use of payday loans. The study wants to learn what types of people payday lenders are targeting. 
 
