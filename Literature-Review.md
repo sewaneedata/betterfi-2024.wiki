@@ -1,16 +1,16 @@
 https://docs.google.com/presentation/d/1QDxGyjXGdZKtctoc51c76ViSa0MZ4lJYmP_reBuASqk/edit?usp=sharing
 
 # Types of Predatory Loans:
-Payday - Short-term loan, $500 limit, 2-4 week period (usually), around 460% APR
-Flex - Similar to a line of credit, $4,000 loan limit, about 279% APR
-Title - Uses car as collateral, $1,000 average, 30 day period
+Payday - Short-term loan, $500 limit, 2-4 week period (usually), around 460% APR.
+Flex - Similar to a line of credit, $4,000 loan limit, about 279% APR.
+Title - Uses car as collateral, $1,000 average, 30 day period.
 
 # Why Do We Care About Predatory Lending? Why is it Important?
-* The payday lending market is roughly worth more than 30 billion 
-* On average 12 million Americans are set to take out payday loans each year 
+* The payday lending market is roughly worth more than 30 billion.
+* On average 12 million Americans are set to take out payday loans each year.
 * Predatory lenders actively target low-income groups , minority communities and service members.
-* Deceiving business model and no evidence that these loans help financial disparity
-* 80% of tracked borrowers of payday loans from the last 10 months rolled over or re-borrowed
+* Deceiving business model and no evidence that these loans help financial disparity.
+* 80% of tracked borrowers of payday loans from the last 10 months rolled over or re-borrowed.
 
 # What Do We Know About Predatory Lending?
 ### Struggle between Lawmakers and Lenders
