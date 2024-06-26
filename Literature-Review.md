@@ -13,10 +13,16 @@ Title - Uses car as collateral, $1,000 average, 30 day period
 * 80% of tracked borrowers of payday loans from the last 10 months rolled over or re-borrowed
 
 ### What Do We Know About Predatory Lending?
-* Struggle between Lawmakers and Lenders
-**  Loopholes: geographical, loan duration, etc 
+Struggle between Lawmakers and Lenders
+1. Loopholes: geographical, loan duration, etc 
 
+Litigation involving Loan Companies
+1. CFPB vs. Lenders
+2. Lenders vs. Borrowers
 
+Predatory Lenders trap Borrowers
+1. Attracting vulnerable individuals
+2. Litigation as means to profit
 
 ### What Do We Need to Research More?
 
