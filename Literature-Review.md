@@ -25,8 +25,14 @@ Title - Uses car as collateral, $1,000 average, 30 day period
 2. Litigation as means to profit
 
 # What Do We Need to Research More?
+### We need to know how exactly they’re marketing to minority communities specifically and how are they targeting them.
+* Is it more than just advertising in Spanish and being culturally knowledgeable?
 
+### We need to know whether race or ethnicity is a more significant factor in deciding where put locations.
+* What’s the relationship between race and income and the location of lenders?
 
+### Why are they targeting minority communities?
+* We don’t necessarily know why they’re targeted beyond lack of traditional credit access.
 
 # What Are the Strengths and Weaknesses of Our Sources?
 
