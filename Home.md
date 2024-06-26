@@ -1,7 +1,7 @@
 ## Summary Of Project:
 We will work with BetterFi to efficiently combat the predatory lending crisis in Tennessee by determining the most susceptible neighborhoods in Hamilton and Rutherford County.
 
-## Final Product: 
+## Final Product: Coming Soon!
 
 ## Project Contributors:
 - Gavin Clark C '27 
