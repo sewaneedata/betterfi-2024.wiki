@@ -42,6 +42,5 @@ We understand the specific ways in which Predatory Lending negatively impacts Am
 We know how difficult it is to regulate predatory lending firms.
 
 ### Weaknesses: 
-Many of our sources are articles from ProPublica.
-Many sources are before from 2015.
+Many of our sources are articles from ProPublica. <br> Many sources are before from 2015.
 
