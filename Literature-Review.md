@@ -36,5 +36,12 @@ Title - Uses car as collateral, $1,000 average, 30 day period.
 
 # What Are the Strengths and Weaknesses of Our Sources?
 
+### Strengths: 
+A lot of the news articles we read have similar points as the academic papers.
+We understand the specific ways in which Predatory Lending negatively impacts Americans.
+We know how difficult it is to regulate predatory lending firms.
 
+### Weaknesses: 
+Many of our sources are articles from ProPublica.
+Many sources are before from 2015.
 
