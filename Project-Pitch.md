@@ -1,0 +1,3 @@
+Our project has three main goals. The first includes a methodology for evaluating the most susceptible areas in Hamilton and Rutherford counties. Second, we will rank census tracts from most vulnerable to least. Third, we will identify partners and referral organizations that can help BetterFi expand.
+
+We hypothesize that predatory lenders will be located in low-income communities targeting minority groups. According to Brian Melter in the Quarterly Journal of Economics, predatory lenders target low-income communities, and lenders target communities that are African American and Latino (Li et al, 2009).
