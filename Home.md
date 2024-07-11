@@ -1,4 +1,4 @@
-## Summary Of Project:
+## Summary of Project:
 We are working with BetterFi to efficiently combat the predatory lending crisis in Tennessee by determining the most susceptible neighborhoods in Hamilton and Rutherford Counties.
 
 ## Final Product: Coming Soon!
