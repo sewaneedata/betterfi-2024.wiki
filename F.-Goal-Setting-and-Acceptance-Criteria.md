@@ -1,5 +1,5 @@
-Canva Link: 
-https://www.canva.com/design/DAGJbthXLXg/CCADClxE4FBqzxVyarOohw/edit?utm_content=DAGJbthXLXg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+Canva Link:[Click Here!] 
+(https://www.canva.com/design/DAGJbthXLXg/CCADClxE4FBqzxVyarOohw/edit?utm_content=DAGJbthXLXg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 Base Goals: (Bare minimum)
 Develop a methodology for ranking or prioritizing where BetterFi should focus its efforts.
