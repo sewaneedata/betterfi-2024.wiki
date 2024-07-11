@@ -1,3 +1,6 @@
+Literature Review: <a href="https://docs.google.com/presentation/d/1QDxGyjXGdZKtctoc51c76ViSa0MZ4lJYmP_reBuASqk/edit?usp=sharing
+" >Click Here</a>
+
 https://docs.google.com/presentation/d/1QDxGyjXGdZKtctoc51c76ViSa0MZ4lJYmP_reBuASqk/edit?usp=sharing
 
 # Types of Predatory Loans:
