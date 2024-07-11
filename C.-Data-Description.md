@@ -1,6 +1,6 @@
 We are working with BetterFi to efficiently combat the predatory lending crisis in Tennessee by determining the most susceptible neighborhoods in Hamilton and Rutherford County.
 
-**Where did the Data come from?**
+# Where did the Data come from?
 U.S Census Data
 tidycensus library
 
