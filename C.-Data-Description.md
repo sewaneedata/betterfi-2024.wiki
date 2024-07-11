@@ -12,7 +12,7 @@ We are working with BetterFi to efficiently combat the predatory lending crisis 
 Strings 
 * Company Name, Street Address, City. Zip Code, Company ID, Branch ID.
 
-#What is the Unit of Observation
+# What is the Unit of Observation
 
 The unit of observation in our data is NMLS Company ID, which groups unique lending locations by their Company.
 Each individual location has a unique Branch ID.
