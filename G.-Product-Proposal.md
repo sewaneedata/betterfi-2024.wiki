@@ -1,4 +1,4 @@
- Problem Statement: 
+ **Problem Statement:** 
 We are working with BetterFi to combat the predatory lending crisis by determining the most vulnerable individuals in Hamilton and Rutherford counties.
 
 BetterFi:
