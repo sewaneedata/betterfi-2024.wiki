@@ -20,7 +20,7 @@ Each individual location has a unique Branch ID.
 # What in the Dataset is important for our project?
 
 Demographic information
-Race, Income Level, Gender, Age, Family and Marital Status, Employment Status, Education Level, Veteran Status, Disability Status
+Race, Income Level, Marital Status, Employment Status, Education Level, Veteran Status, Disability Status
 
 Location of Lending firms
 Street Addresses, Cities, Number of unique firms, Number of branches of firms
